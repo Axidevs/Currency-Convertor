@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #c6dbc2;
+  font-family: system-ui, sans-serif;
+}
+
+#container {
+  width: min(100%, 720px);
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+h2 {
+  text-align: center;
+  color: #1d1d1d;
+  letter-spacing: 1px;
+}
+
+#page {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+#signup,
+#info {
+  flex: 1 1 260px;
+}
+
+#signup p,
+#from p,
+#to p {
+  margin: 0 0 0.75rem;
+  font-weight: 700;
+  color: #333333;
+}
+
+form {
+  width: 100%;
+}
+
+#enter {
+  width: 100%;
+  border: 2px solid #333333;
+  border-radius: 14px;
+  padding: 0.9rem 1rem;
+}
+
+#info {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+#from,
+#to {
+  flex: 1;
+  background: #f6f4ff;
+  border-radius: 18px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+#from1,
+#to1 {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+#from1 img,
+#to1 img {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+}
+
+#from1 select,
+#to1 select {
+  width: auto;
+  min-width: 120px;
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  border: 1px solid #d1c9ee;
+  background: #ffffff;
+}
+
+.msg {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-radius: 18px;
+  border: 1px solid #e8d7ff;
+  background: #fbf5ff;
+}
+
+.msg p {
+  margin: 0;
+  font-weight: 700;
+  color: #4f2d7f;
+}
+
+#btn {
+  padding: 0.95rem 1.5rem;
+  border: none;
+  border-radius: 16px;
+  background-color: #ffafcc;
+  color: #1d1d1d;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(255, 175, 204, 0.3);
+}
+
+@media (max-width: 720px) {
+  #page {
+    flex-direction: column;
+  }
+
+  .msg {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
